@@ -1,0 +1,6 @@
+{
+  "name": "القرآن الكريم – Al Quran",
+  "description": "تطبيق القرآن الكريم الكامل بالرسم العثماني الموثوق مع التلاوة الصوتية، الأذكار، السبحة الإلكترونية، مواقيت الصلاة، اتجاه القبلة، ومتابعة الختمة ودعم العمل دون إنترنت.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

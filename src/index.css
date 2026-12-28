@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --surface-canvas: #f8f5fc;
+    --surface-card: #ffffff;
+    --surface-elevated: #f1e8fb;
+    --surface-border: rgba(114, 0, 216, 0.16);
+    --text-primary: #1a0030;
+    --text-secondary: #4e2a6e;
+    --text-muted: #6c4a8a;
+    --accent-gold: #8c6b00;
+    --accent-gold-bright: #ffd700;
+    --accent-purple: #7200d8;
+    --accent-luminous: #9e00d6;
+  }
+
+  .dark {
+    --surface-canvas: #100019;
+    --surface-card: #1d0036;
+    --surface-elevated: #2a004f;
+    --surface-border: rgba(255, 215, 0, 0.22);
+    --text-primary: #ffffff;
+    --text-secondary: #e7d4ff;
+    --text-muted: #bfa3e3;
+    --accent-gold: #ffd700;
+    --accent-gold-bright: #ffd700;
+    --accent-purple: #7200d8;
+    --accent-luminous: #c000ff;
+  }
+
+  html {
+    direction: rtl;
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+  }
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Tajawal', serif;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  line-height: 2.35;
+}
+
+.font-ui {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.islamic-pattern-bg {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(192, 0, 255, 0.14), transparent 42%),
+    radial-gradient(circle at 80% 0%, rgba(114, 0, 216, 0.22), transparent 48%),
+    radial-gradient(circle at 50% 100%, rgba(255, 215, 0, 0.06), transparent 55%);
+}
+
+html:not(.dark) .islamic-pattern-bg {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(192, 0, 255, 0.08), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(114, 0, 216, 0.1), transparent 50%),
+    radial-gradient(circle at 50% 100%, rgba(140, 107, 0, 0.06), transparent 55%);
+}
+
+.gold-frame-border {
+  border: 1px solid rgba(255, 215, 0, 0.38);
+  box-shadow:
+    inset 0 0 0 1px rgba(192, 0, 255, 0.14),
+    0 12px 32px -12px rgba(16, 0, 25, 0.55);
+}
+
+html:not(.dark) .gold-frame-border {
+  border: 1px solid rgba(114, 0, 216, 0.22);
+  box-shadow:
+    inset 0 0 0 1px rgba(140, 107, 0, 0.12),
+    0 10px 26px -12px rgba(36, 0, 68, 0.16);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #fff5be 0%, #ffd700 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html:not(.dark) .gold-text-gradient {
+  background: linear-gradient(135deg, #7200d8 0%, #4b0082 55%, #8c6b00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.35rem);
+}
+
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top, 0px), 0px);
+}
+
+/* Custom royal purple scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(114, 0, 216, 0.45);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 215, 0, 0.55);
+}

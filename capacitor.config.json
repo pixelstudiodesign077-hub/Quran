@@ -1,0 +1,12 @@
+{
+  "appId": "com.alquran.royal",
+  "appName": "القرآن الكريم",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#100019",
+    "allowMixedContent": false
+  }
+}
